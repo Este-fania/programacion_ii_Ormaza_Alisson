@@ -23,3 +23,36 @@ console.log ('Energia del robot:', mazinger.energia);
 
 mazinger.atacar(3000,1000);
 
+class BestiaMecanica {
+    nombre: string;
+    energia: number;
+    temperatura: number;
+    piloto?: string | null;
+    constructor(
+        nombre:string,
+        energia:number=40,
+        temperatura: number=48,
+        piloto?:string
+    ){
+        this.nombre = nombre;
+        this.energia = energia;
+        this.temperatura = temperatura;
+        this.piloto = piloto ?? null
+
+    }
+    puedeAtacar():void{
+        if(this.energia>80&& this.temperatura<50){
+            console.log("Preparando para atacar")
+        }
+    }
+    obtenerPiloto():string {
+        return this.piloto ?? "sin piloto asignado";
+    }
+}
+
+const bestia1:BestiaMecanica= new BestiaMecanica("k-78",100,50,"Koyi");
+bestia1.puedeAtacar();
+console.log(bestia1.obtenerPiloto());
+const bestia2:BestiaMecanica= new BestiaMecanica("K-79");
+bestia2.puedeAtacar();
+console.log(bestia2.obtenerPiloto());

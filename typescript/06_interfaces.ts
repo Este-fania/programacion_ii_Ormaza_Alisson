@@ -17,7 +17,7 @@ console.log('perfil 1: ${usuario.nombre}, edad: ${usuario.edad}, correo: ${usuar
 interface producto {
     id: number;
     nombre: string;
-    precio: number;
+    precio: number;          
     disponible: boolean;
 }
 
@@ -44,5 +44,4 @@ console.log("Arreglo de productos:");
 produtos.forEach((prod) => {
     console.log('- ${prod.nombre}, precio: ${prod.precio}, disponible: ${prod.disponible}');
 });
-
 
