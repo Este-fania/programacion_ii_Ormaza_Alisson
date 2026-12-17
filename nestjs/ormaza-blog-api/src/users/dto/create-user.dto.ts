@@ -23,10 +23,12 @@ export class CreateUserDto {
   password!: string | undefined;
 
   @IsOptional()
-  @IsIn(['user', 'admin'], { message: 'El rol debe ser user o admin' })
+  @IsIn(['user', 'admin','readonly'], { message: 'El rol debe ser user o admin' })
   role?: string;
 
   @IsOptional()
   @IsBoolean()
   isActive?: boolean;
 }
+
+
